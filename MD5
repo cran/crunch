@@ -1,4 +1,4 @@
-04e29d7e572c4943c694530b45e8f877 *DESCRIPTION
+5646b6657edd7f6a7fc679ba0358af11 *DESCRIPTION
 17aa6498b8a456a686b5d69613680c86 *NAMESPACE
 3f9c10976dfd2e0b57ab1858caf519d5 *R/AllClasses.R
 15b156a6b8cfa7cd1b9cc7211d464cd6 *R/AllGenerics.R
@@ -126,9 +126,9 @@ da6d003db07dd3b72711280084f33789 *R/variable-summary.R
 31845056b3288f6cdd0aa1a449dee614 *R/variable.R
 09d72bbea6e52dbfc663d39afbe6d3a4 *R/variables.R
 bae6bfc2de3478e64477c7009df56b04 *R/versions.R
-656f7295d42630f0810720dfaa7d814e *R/weight.R
+203345b2edb0b63af5127fe494922df0 *R/weight.R
 3dbb92aeae874b1195f55849822e0929 *R/zcl.R
-469c6c843ee947a9c9fc8d6915bbdef6 *build/vignette.rds
+1269719a8f1cfee72b75f02934de35ca *build/vignette.rds
 45cf741ecdbc6ff47bdbac4c14fc79ea *data/SO_schema.rda
 213e5ce4e18493126fef50bebf7a7d77 *data/SO_survey.rda
 470fa2f3b4b84c6a669e5dc5f7dbf77c *inst/WORDLIST
@@ -146,7 +146,7 @@ deae939f654be51a346154688d60cb67 *inst/doc/analyze.Rmd
 a7c69ad0c3e2f5a801dd06c87dd168ea *inst/doc/crunch-internals.html
 3c7d0e98794204d88e512deda2bc4843 *inst/doc/crunch.R
 fb92c575564844a40d5a4ce0c0bf0468 *inst/doc/crunch.Rmd
-4c6c93a74b4fa88e5a544caff2e4136e *inst/doc/crunch.html
+5de39bfbb5799f81fc353247842be39d *inst/doc/crunch.html
 13676275533fff7ae5129c00b51efa02 *inst/doc/deck-cookbook.R
 66568ae5e6ce2ca2e0b2f25e694156f7 *inst/doc/deck-cookbook.Rmd
 7d82438353f39f2ab662806c2c7cc4f2 *inst/doc/deck-cookbook.html
@@ -166,7 +166,7 @@ abeefd504da13189bd24e9797aaf2ef7 *inst/doc/fork-and-merge.html
 97c061642a5cf30252e18c5841b8bc9c *inst/doc/projects.html
 04ee8ba13d296f864ce467953b12ed6c *inst/doc/subtotals.R
 7e7f60240a2fa0c86c15800482544150 *inst/doc/subtotals.Rmd
-7ff8f9462c364c246ca54f48d7cf8512 *inst/doc/subtotals.html
+72be84eceec8002d1d7ec92e83ecc7e4 *inst/doc/subtotals.html
 cb57427b3d2d0989a0973d01929f7199 *inst/doc/variable-order.R
 93ba0010d043d397a69ce4b3ed309d32 *inst/doc/variable-order.Rmd
 de9d5cb1e7ae434ed184d7417afd8384 *inst/doc/variable-order.html
@@ -180,7 +180,7 @@ bb9949c845975d69b059251b7d8a0ff2 *inst/doc/variables.R
 ab226e6c02cdfaf0466c51985118c8f0 *inst/httptest/redact.R
 8d55bb3f55d0732e8b867cd273a485b5 *inst/httptest/start-vignette.R
 c1ad0ec20cf686b515b12bb648b883b6 *inst/junit_fix.R
-412512a37ae30ca126ee5e562faa203d *inst/mocks.tgz
+b3ee2e5834bc28aa30ce387840160cdf *inst/mocks.tgz
 9a204f5905bd67b40736d596a066f67f *man/AbstractCategory.Rd
 40b1a090bc0296b78aabaed5199173af *man/Categories.Rd
 6789cf4f8e2f0b29a11d136fa0fe5fdf *man/ContextManager.Rd
@@ -466,7 +466,7 @@ d41d8cd98f00b204e9800998ecf8427e *tests/testthat/empty.png
 cb8b1614268ee9fb3b28395546cc0cee *tests/testthat/fake.csv
 22029c336fcc1d89063cdd4fbca83154 *tests/testthat/helper-contexts.R
 858165dce0bd3fa19ad53807fbaece6a *tests/testthat/helper-expectations.R
-10ff31c5259555c569f19d3a226f6c0c *tests/testthat/helper.R
+49644e7c5a755114f57a87a874a6d548 *tests/testthat/helper.R
 7e27909c7d9bc34b292cbd67bd7e070c *tests/testthat/print-folders.R
 19f586fff7ef0ad8069fb8dfded0b35d *tests/testthat/print-projects.R
 933c7f5ee22208b55dbc57650827741b *tests/testthat/setup.R
@@ -476,7 +476,7 @@ e3bb07cea4c8303fc086fa3a13884fff *tests/testthat/teardown.R
 8e7a1e0c613ae924aaa078fec6cd76d6 *tests/testthat/test-add-array.R
 22588a598b44bd7f34f85bb3c7b33fa2 *tests/testthat/test-add-subvariable.R
 1b210ed691c4ffce2c6a32b29674bcf1 *tests/testthat/test-add-variable-definition.R
-a1514ec5567f9bae4914746c6825dfaf *tests/testthat/test-add-variable.R
+fd78de5b1682757e01ae132391d5c666 *tests/testthat/test-add-variable.R
 f9ce17ba45d885c74b6db4df3662c2de *tests/testthat/test-api.R
 de3faa3f665fa71610f1962d11e367c4 *tests/testthat/test-append-arrays.R
 29ee3973bef7542b02a91de635ea7af6 *tests/testthat/test-append-conflicts.R
@@ -485,7 +485,7 @@ def7d61b9f7ea1e0a0bb85990b4f70f0 *tests/testthat/test-append-sparse.R
 1fb88e096e899dcfbaa6c39e746b253d *tests/testthat/test-append-subset.R
 ba78b067de595cc4e14a73e293fe4d52 *tests/testthat/test-append-subvariables.R
 286d3b3dd9320b8f67aa516395573b63 *tests/testthat/test-appending.R
-e4c6c2f2641cbf9368473e57a6086317 *tests/testthat/test-as-data-frame.R
+7662ccd14b62a38e5b5d6850d49226c6 *tests/testthat/test-as-data-frame.R
 098a796738465e0565f9e2b3a691e922 *tests/testthat/test-auth.R
 b075a5ba97b4074ff5ea8bf07d8b8a2e *tests/testthat/test-automation.R
 9e4e03c7f33f1a18bd01e896d44342ee *tests/testthat/test-batches.R
@@ -522,7 +522,7 @@ e7fdb06a5e2142536e6074f45e93c021 *tests/testthat/test-cube-with-expression.R
 8fddb7cc11cc01c2a03f7a112dd64edc *tests/testthat/test-cubes.R
 34f1c69f4759d7a43ae3eb45e9ca5b7d *tests/testthat/test-cut.R
 aa5176f74a6442e3e76006f90882b5b3 *tests/testthat/test-dataset-catalog.R
-199e4d00bda64043f4ae56ddf5f0847f *tests/testthat/test-dataset-entity.R
+3f9874bae7b332e7b4a43301ce7f16e6 *tests/testthat/test-dataset-entity.R
 bbd17566b8ac343a76e7c0b2b4902f65 *tests/testthat/test-dataset-reference.R
 5ea6d2f11205b23c84041950111feca1 *tests/testthat/test-dataset-stream.R
 5c1232730b1aec89733f63bc18be254c *tests/testthat/test-datetime.R
